@@ -38,7 +38,7 @@ A minimal React + TypeScript app for uploading audio files and transcribing them
 ## License
 MIT
 
-❤️ Support
+## Support
 
 If you find this project helpful:
 
@@ -46,7 +46,7 @@ If you find this project helpful:
 🔁 Share it with your network
 💬 Leave feedback or suggestions
 
-🌟 Contribute
+🌟## Contribute
 
 Contributions are welcome!
 If you have an idea or improvement, open a PR or issue — I’d love to collaborate.
